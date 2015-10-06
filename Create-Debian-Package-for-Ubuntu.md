@@ -2,7 +2,7 @@
 - [Ubuntu](http://www.ubuntu.com/) OS or derivate (we use [Linux Mint](http://linuxmint.com/) 17.1 Rebecca 32 bit)
 - [Eclipse](https://eclipse.org/) (we use Eclipse Luna 4.4.2)
 
-# Step
+# Steps
 ## Get the source
 - Download [Arasuite](https://github.com/ProgettoRadis/ArasuiteIta) source from github and import in Eclipse workspace 
 
