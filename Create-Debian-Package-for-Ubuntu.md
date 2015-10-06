@@ -20,7 +20,7 @@
 
 ## Copy the compiled files
 - Copy the folder "AraWord" (inside the project AraWord of your workspace only if you run with Ant the build.xml) in `/home/nameOfUser/ArasuiteIta/opt/Arasuite`
-- Copy the folder "release" (inside the project galleryManager of your workspace only if you run with Ant the build.xml) in `/home/nameOfUser/ArasuiteIta/opt/Arasuite` and rename the folder in "GalleryManger"
+- Copy the folder "release" (inside the project galleryManager of your workspace only if you run with Ant the build.xml) in `/home/nameOfUser/ArasuiteIta/opt/Arasuite` **and rename the folder in "GalleryManger"**
 - Copy the folder "TICO" (inside the project TICO of your workspace only if you run with Ant the build.xml) in `/home/nameOfUser/ArasuiteIta/opt/Arasuite`
 
 The structure at the end of the previous steps it will be (i show only the folders):
