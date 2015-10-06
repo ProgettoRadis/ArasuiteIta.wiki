@@ -6,7 +6,7 @@
 ## Get the source
 - Download [Arasuite](https://github.com/ProgettoRadis/ArasuiteIta) source from github and import in Eclipse workspace 
 
-## Compile Projects
+## Compile Projects in Eclipse
 - Run with Ant AraWord/build.xml (it creates folder "Araword" in the project "AraWord" in your workspace)
 - Run with Ant galleryManager/build.xml (it creates a folder "release" in the project "galleryManager" in your workspace)
 - Run with Ant TICO/build.xml (it will be create a folder "TICO" in the project "TICO" in your workspace)
