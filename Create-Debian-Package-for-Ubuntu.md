@@ -26,15 +26,15 @@
 The structure at the end of the previous steps it will be (i show only the folders):
 
 * /home/nameOfUser/ArasuiteIta
-* |_ opt
-*   |_ Arasuite
-*     |_ AraWord
-*     |_ GalleryManager
-*     |_ TICO
-* |_ usr
-*   |_ share
-*     |_ Applications
-*     |_ icons
+** |_ opt
+***   |_ Arasuite
+***     |_ AraWord
+***     |_ GalleryManager
+***     |_ TICO
+** |_ usr
+***   |_ share
+****     |_ Applications
+*****     |_ icons
 
 ## Launch the command for create the package
 - open the Terminal and launch `dpkg --build ArasuiteIta/ arasuiteita_1.0.deb`
