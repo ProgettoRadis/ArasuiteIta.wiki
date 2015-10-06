@@ -23,18 +23,6 @@
 - Copy the folder "release" (inside the project galleryManager of your workspace only if you run with Ant the build.xml) in `/home/nameOfUser/ArasuiteIta/opt/Arasuite` **and rename the folder in "GalleryManger"**
 - Copy the folder "TICO" (inside the project TICO of your workspace only if you run with Ant the build.xml) in `/home/nameOfUser/ArasuiteIta/opt/Arasuite`
 
-The structure at the end of the previous steps it will be (i show only the folders):
-
-* /home/nameOfUser/ArasuiteIta
-** |_ opt
-***   |_ Arasuite
-***     |_ AraWord
-***     |_ GalleryManager
-***     |_ TICO
-** |_ usr
-***   |_ share
-****     |_ Applications
-*****     |_ icons
 
 ## Launch the command for create the package
 - open the Terminal and launch `dpkg --build ArasuiteIta/ arasuiteita_1.0.deb`
